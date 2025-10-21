@@ -21,8 +21,4 @@ Use
 curl http://localhost:30080/api/tasks
 ```
 
-Screenshots
-- kubectl apply
-- pods and services
-- curl to an endpoint
-- Mongo data persists after MongoDB pod restart
+
